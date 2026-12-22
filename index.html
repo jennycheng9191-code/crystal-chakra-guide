@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>水晶脈輪圖鑑 · 56 顆礦石的物性、鑑定、民俗與五行</title>
+<meta name="claude:search" content="水晶脈輪圖鑑：56 顆水晶依七脈輪與全脈輪分區的單頁圖鑑。點卡片可看物理性質、鑑定與購買（常見仿品、優化處理、辨別要點）、民俗功效與五行搭配，並可依五行或鑑定提示篩選。淺色療癒風卡片版面，類似礦物圖鑑或寶石購買指南。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6F3;
+  --bg2:#FFFDFB;
+  --ink:#4A3F44;
+  --ink-soft:#8A7B82;
+  --card:#FFFFFF;
+  --line:#EFE3E0;
+  --lav:#B9A8C9;
+  --gem:#5E8C8A;
+  --warn:#C08A3E;
+  --c-root:#C4696E;
+  --c-sacral:#DB8A4F;
+  --c-solar:#D9AE4E;
+  --c-heart:#7BAE8B;
+  --c-throat:#6D9FC0;
+  --c-third:#7B7DB8;
+  --c-crown:#A98BC0;
+  --e-metal:#B99A5B;
+  --e-wood:#6FA383;
+  --e-water:#6D9FC0;
+  --e-fire:#C4696E;
+  --e-earth:#CBA24E;
+  --radius:20px;
+  --shadow:0 10px 30px rgba(120,90,100,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  background:
+    radial-gradient(1200px 600px at 85% -5%, rgba(185,168,201,.16), transparent 60%),
+    radial-gradient(1000px 500px at -10% 10%, rgba(244,196,196,.20), transparent 55%),
+    var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-weight:400;
+}
+::selection{background:rgba(185,168,201,.35)}
+
+/* ---------- 頂部導覽 ---------- */
+.nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,253,251,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav .navbtn{
+  display:flex;align-items:center;gap:6px;flex:0 0 auto;
+  border:none;background:transparent;font-family:inherit;cursor:pointer;
+  color:var(--ink-soft);font-size:.82rem;font-weight:500;
+  padding:6px 11px;border-radius:999px;transition:all .25s;
+}
+.nav .navbtn:hover,.nav .navbtn:focus-visible{background:rgba(185,168,201,.14);color:var(--ink);outline:none}
+.nav .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.dot-all{background:conic-gradient(#C4696E,#DB8A4F,#D9AE4E,#7BAE8B,#6D9FC0,#7B7DB8,#A98BC0,#C4696E)}
+
+/* ---------- Hero ---------- */
+.hero{max-width:1100px;margin:0 auto;padding:64px 20px 34px;text-align:center}
+.hero h1{
+  font-family:"Noto Serif TC",serif;font-weight:700;
+  font-size:clamp(1.9rem,5vw,3rem);letter-spacing:.14em;margin-bottom:14px;
+}
+.hero .sub{color:var(--ink-soft);font-size:.95rem;letter-spacing:.06em;max-width:560px;margin:0 auto}
+.spectrum{
+  height:7px;max-width:520px;margin:26px auto 8px;border-radius:99px;
+  background:linear-gradient(90deg,#C4696E,#DB8A4F,#D9AE4E,#7BAE8B,#6D9FC0,#7B7DB8,#A98BC0,#E8C7D8);
+  box-shadow:0 4px 18px rgba(185,120,150,.28);
+}
+.spectrum-label{display:flex;justify-content:space-between;max-width:520px;margin:0 auto;font-size:.72rem;color:var(--ink-soft);letter-spacing:.05em}
+.disclaimer{
+  max-width:680px;margin:30px auto 0;padding:13px 18px;
+  background:rgba(255,255,255,.72);border:1px dashed rgba(185,168,201,.55);
+  border-radius:14px;font-size:.8rem;color:var(--ink-soft);text-align:left;
+}
+.disclaimer b{color:var(--ink);font-weight:500}
+.disclaimer p+p{margin-top:6px}
+
+/* ---------- 篩選 ---------- */
+.filterbar{
+  position:sticky;top:52px;z-index:50;
+  max-width:1100px;margin:8px auto 0;padding:10px 16px;
+  display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;
+}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:100%}
+.chip{
+  border:1px solid var(--line);background:rgba(255,255,255,.9);color:var(--ink-soft);
+  font-size:.83rem;font-weight:500;padding:6px 15px;border-radius:999px;cursor:pointer;
+  transition:all .22s;font-family:inherit;letter-spacing:.05em;
+}
+.chip:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.chip:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+.chip.on{color:#fff;border-color:transparent}
+.chip[data-e="全部"].on{background:var(--ink)}
+.chip[data-e="金"].on{background:var(--e-metal)}
+.chip[data-e="木"].on{background:var(--e-wood)}
+.chip[data-e="水"].on{background:var(--e-water)}
+.chip[data-e="火"].on{background:var(--e-fire)}
+.chip[data-e="土"].on{background:var(--e-earth)}
+.chip[data-e="百搭"].on{background:linear-gradient(120deg,#C4696E,#D9AE4E,#7BAE8B,#6D9FC0,#A98BC0)}
+.chip.auth{font-size:.78rem;padding:5px 13px}
+.chip.auth.on{background:var(--gem)}
+.chip.auth[data-a="fake"].on,.chip.auth[data-a="treat"].on{background:var(--warn)}
+.filter-hint{width:100%;text-align:center;font-size:.74rem;color:var(--ink-soft);letter-spacing:.04em}
+
+/* ---------- 區塊 ---------- */
+.wrap{max-width:1100px;margin:0 auto;padding:10px 20px 90px}
+.section{padding-top:46px;position:relative;scroll-margin-top:150px}
+.sec-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.sec-orb{
+  width:46px;height:46px;border-radius:50%;flex:0 0 auto;position:relative;
+}
+.sec-orb::after{
+  content:"";position:absolute;inset:-9px;border-radius:50%;
+  background:inherit;opacity:.22;filter:blur(9px);z-index:-1;
+}
+.sec-title{font-family:"Noto Serif TC",serif;font-size:1.5rem;font-weight:600;letter-spacing:.1em}
+.sec-title small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:.76rem;font-weight:400;color:var(--ink-soft);letter-spacing:.14em;margin-top:2px}
+.sec-desc{color:var(--ink-soft);font-size:.87rem;margin:4px 0 22px 62px;max-width:640px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:20px 20px 18px;
+  box-shadow:var(--shadow);border-top:4px solid var(--accent,#ccc);
+  cursor:pointer;transition:transform .22s,box-shadow .22s,opacity .3s,filter .3s;
+  display:flex;flex-direction:column;gap:8px;text-align:left;font-family:inherit;color:inherit;border-left:none;border-right:none;border-bottom:none;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(120,90,100,.14)}
+.card:focus-visible{outline:2px solid var(--lav);outline-offset:3px}
+.card.hide{display:none}
+.section.hide{display:none}
+.card h3{font-family:"Noto Serif TC",serif;font-size:1.08rem;font-weight:600;letter-spacing:.06em}
+.card .en{font-size:.72rem;color:var(--ink-soft);letter-spacing:.09em;text-transform:uppercase}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.badge{font-size:.7rem;padding:2.5px 10px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.b-elem{color:#fff}
+.b-金{background:var(--e-metal)}.b-木{background:var(--e-wood)}.b-水{background:var(--e-water)}
+.b-火{background:var(--e-fire)}.b-土{background:var(--e-earth)}
+.b-百搭{background:linear-gradient(120deg,#C4696E,#D9AE4E,#7BAE8B,#6D9FC0,#A98BC0)}
+.b-hard{background:rgba(185,168,201,.16);color:var(--ink-soft)}
+.b-warn{background:rgba(192,138,62,.12);color:var(--warn);border:1px solid rgba(192,138,62,.3)}
+.b-check{background:rgba(94,140,138,.1);color:var(--gem);border:1px solid rgba(94,140,138,.28)}
+.card .hook{font-size:.8rem;color:var(--ink-soft);line-height:1.6;margin-top:2px}
+.card .more{font-size:.74rem;color:var(--lav);font-weight:500;letter-spacing:.08em;margin-top:auto;padding-top:8px}
+
+/* ---------- Modal ---------- */
+.overlay{
+  position:fixed;inset:0;background:rgba(74,63,68,.34);backdrop-filter:blur(5px);
+  display:none;align-items:flex-end;justify-content:center;z-index:100;padding:0;
+}
+.overlay.show{display:flex}
+.modal{
+  background:var(--bg2);width:100%;max-width:680px;max-height:88vh;overflow-y:auto;
+  border-radius:26px 26px 0 0;padding:28px 26px 44px;position:relative;
+  animation:rise .3s cubic-bezier(.2,.8,.3,1);
+}
+@media(min-width:720px){
+  .overlay{align-items:center;padding:24px}
+  .modal{border-radius:26px;padding:34px 36px 40px}
+}
+@keyframes rise{from{transform:translateY(36px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .modal{animation:none}
+  .card,.chip{transition:none}
+}
+.close{
+  position:sticky;top:0;float:right;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:1rem;
+  cursor:pointer;line-height:1;z-index:2;
+}
+.close:hover{color:var(--ink)}
+.m-head{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+.m-head h2{font-family:"Noto Serif TC",serif;font-size:1.6rem;font-weight:700;letter-spacing:.08em}
+.m-head .en{color:var(--ink-soft);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.m-badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.b-chakra{color:#fff}
+.m-sec{margin-top:20px}
+.m-sec h4{
+  font-size:.82rem;font-weight:700;letter-spacing:.16em;color:var(--ink-soft);
+  margin-bottom:9px;display:flex;align-items:center;gap:8px;
+}
+.m-sec h4::before{content:"";width:16px;height:2px;border-radius:2px;background:var(--lav)}
+.phys{width:100%;border-collapse:collapse;font-size:.86rem}
+.phys td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.phys td:first-child{color:var(--ink-soft);width:88px;white-space:nowrap}
+.folk-tag{font-size:.68rem;color:#fff;background:var(--lav);border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px;font-weight:400}
+.folk-list{list-style:none;font-size:.88rem}
+.folk-list li{padding:4px 0 4px 20px;position:relative}
+.folk-list li::before{content:"✦";position:absolute;left:2px;color:var(--lav);font-size:.7rem;top:8px}
+
+/* 鑑定區 */
+.m-sec.gem{background:rgba(94,140,138,.06);border:1px solid rgba(94,140,138,.18);border-radius:16px;padding:14px 16px 12px}
+.m-sec.gem h4::before{background:var(--gem)}
+.gem-tag{font-size:.68rem;color:#fff;background:var(--gem);border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px;font-weight:400}
+.gem-table td:first-child{width:96px}
+.gem-table tr:last-child td{border-bottom:none}
+.gem-flags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.gem-note{font-size:.8rem;color:var(--warn);background:rgba(192,138,62,.08);border-radius:10px;padding:8px 12px;margin-top:8px}
+.gem-tip{font-size:.83rem;margin-top:8px;padding:8px 12px;background:#fff;border-radius:10px;border-left:3px solid var(--gem)}
+
+.pair-note{font-size:.86rem;background:rgba(185,168,201,.1);border-radius:14px;padding:12px 16px;margin-bottom:12px}
+.pair-group{margin-top:10px;font-size:.85rem}
+.pair-group .pg-t{font-weight:600;font-size:.8rem;letter-spacing:.08em;margin-bottom:4px}
+.pg-good .pg-t{color:var(--e-wood)}
+.pg-same .pg-t{color:var(--e-water)}
+.pg-bad .pg-t{color:var(--e-fire)}
+.pair-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pchip{font-size:.76rem;padding:3px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);cursor:pointer;font-family:inherit;transition:all .2s}
+.pchip:hover{border-color:var(--lav);color:var(--lav)}
+.m-foot{margin-top:26px;font-size:.72rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+
+footer{max-width:1100px;margin:0 auto;padding:0 20px 60px;text-align:center;color:var(--ink-soft);font-size:.76rem;letter-spacing:.05em}
+footer .spectrum{max-width:220px;height:4px;margin:0 auto 16px}
+footer .src{max-width:680px;margin:10px auto 0;font-size:.7rem;line-height:1.7}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="脈輪導覽">
+  <div class="nav-inner" id="navInner"></div>
+</nav>
+
+<header class="hero">
+  <h1>水晶脈輪圖鑑</h1>
+  <p class="sub">56 顆礦石 · 依七脈輪與全脈輪分類<br>物理性質 × 鑑定與購買 × 民俗流傳功效 × 五行屬性 × 搭配指南</p>
+  <div class="spectrum" role="img" aria-label="七脈輪光譜：由海底輪到頂輪"></div>
+  <div class="spectrum-label"><span>海底</span><span>臍</span><span>太陽</span><span>心</span><span>喉</span><span>眉心</span><span>頂</span><span>全</span></div>
+  <div class="disclaimer">
+    <p><b>閱讀說明</b>：「物理性質」依礦物學公開資料撰寫，屬科學內容；「民俗流傳功效」與「五行屬性」為坊間流傳說法，<b>無科學實證</b>，僅供文化參考。五行歸屬各派說法不一，本站以通行的色彩對應法為主，具爭議者於卡片中並列註明。</p>
+    <p><b>關於鑑定</b>：「鑑定與購買」依 GIA 等寶石學公開資料整理，屬寶石學內容。居家方法只能初步篩選，<b>無法取代正式鑑定</b>；貴重品請送合格鑑定機構。刮痕、滴酸、熱針等測試會損傷石頭，不建議用在成品上。標示「待確認」者為目前查證不足或說法分歧。</p>
+  </div>
+</header>
+
+<div class="filterbar" id="filterbar" aria-label="篩選">
+  <span class="filter-hint">依五行屬性或鑑定提示篩選（點水晶卡片可查看完整介紹、鑑定與搭配建議）</span>
+  <div class="filter-row" id="elemRow"></div>
+  <div class="filter-row" id="authRow"></div>
+</div>
+
+<main class="wrap" id="main"></main>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="modal" id="modal"></div>
+</div>
+
+<footer>
+  <div class="spectrum"></div>
+  水晶脈輪圖鑑 · 民俗功效與五行內容僅供文化參考，不構成任何醫療或健康建議
+  <div class="src">鑑定資料主要參考：GIA Gem Encyclopedia 與《Gems &amp; Gemology》期刊文章、GIA〈An Introduction to Gem Treatments〉、國際寶石學會（IGS）、Mindat 與相關公開資料。商業名稱（如超七、黑金超七、極光23、紅極光23、黑金骨幹太陽石、彩兔毛）並非礦物學正式名稱，以賣家說明與鑑定結果為準。</div>
+</footer>
+
+<script>
+/* ===================== 資料 ===================== */
+const CHAKRAS = {
+  root:   {name:"海底輪", en:"Muladhara · Root", color:"var(--c-root)",   hex:"#C4696E", desc:"位於脊椎底端。民俗上對應接地、安全感與生存能量，是整條脈輪的根基。"},
+  sacral: {name:"臍輪",   en:"Svadhisthana · Sacral", color:"var(--c-sacral)", hex:"#DB8A4F", desc:"位於下腹。民俗上對應創造力、熱情與情感的流動。"},
+  solar:  {name:"太陽神經叢輪", en:"Manipura · Solar Plexus", color:"var(--c-solar)", hex:"#D9AE4E", desc:"位於上腹。民俗上對應自信、意志力與行動力，也是常見的財運對應輪位。"},
+  heart:  {name:"心輪",   en:"Anahata · Heart", color:"var(--c-heart)", hex:"#7BAE8B", desc:"位於胸口。民俗上對應愛、療癒與人際和諧，粉色與綠色礦石多歸於此。"},
+  throat: {name:"喉輪",   en:"Vishuddha · Throat", color:"var(--c-throat)", hex:"#6D9FC0", desc:"位於喉部。民俗上對應溝通、表達與說出真實，以藍色系礦石為主。"},
+  third:  {name:"眉心輪", en:"Ajna · Third Eye", color:"var(--c-third)", hex:"#7B7DB8", desc:"位於雙眉之間。民俗上對應直覺、洞察與智慧，靛紫色礦石多歸於此。"},
+  crown:  {name:"頂輪",   en:"Sahasrara · Crown", color:"var(--c-crown)", hex:"#A98BC0", desc:"位於頭頂。民俗上對應靈性連結與覺知，以白色、紫色與暈彩礦石為主。"},
+  all:    {name:"全脈輪", en:"All Chakras", color:"linear-gradient(135deg,#C4696E,#DB8A4F,#D9AE4E,#7BAE8B,#6D9FC0,#7B7DB8,#A98BC0)", hex:"#B08BB5", desc:"民俗上被視為同時對應七個脈輪的「百搭型」礦石，多為多礦共生或多色系晶體。", rainbow:true}
+};
+
+const DATA = [
+/* ---------- 海底輪 ---------- */
+{id:"obsidian",name:"黑曜石",en:"Obsidian",chakra:"root",elem:"水",elemNote:"因火山成因，亦有屬火一說",
+ formula:"火山玻璃（SiO₂ 約 70% 以上）",hard:"5–5.5",sys:"非晶質",origin:"墨西哥、美國、冰島",
+ folk:["強力護身、排除負能量的入門首選","接地穩定、緩解思緒過載","民俗稱可斬斷不健康的能量連結"],
+ pair:"與白水晶搭配民俗稱「一吸一淨」；高頻頂輪石過多時，民俗建議以黑曜石壓陣平衡。",
+ auth:{flags:["fake"],
+  fake:"人造玻璃，尤其是鮮豔透明的藍、綠、紅色「黑曜石」，以及帶彩色紋路的煉鐵爐渣玻璃",
+  treat:"目前少見",
+  eye:"天然黑曜石不會是鮮豔透明的藍、紅、黃色；天然的「藍／綠」款只微帶灰調、透光才看得到顏色。放大鏡下大量圓形氣泡、雲霧狀色塊多為人造玻璃",
+  lab:"折射率、比重與化學成分可區分天然火山玻璃與人造玻璃",
+  tip:"黑色、金曜、彩虹黑曜多為天然；色彩鮮豔又透明的款式幾乎都是玻璃。"}},
+{id:"blacktourmaline",name:"黑碧璽",en:"Black Tourmaline (Schorl)",chakra:"root",elem:"水",
+ formula:"複雜硼矽酸鹽（電氣石族）",hard:"7–7.5",sys:"三方晶系",origin:"巴西、非洲、巴基斯坦",
+ folk:["防護辟邪的代表石","民俗稱可吸收電磁波與環境負能量","安定心神、減少外界干擾"],
+ pair:"與粉晶「一防一補」是民俗經典組合；辦公桌防護擺件也常用原礦。",
+ auth:{flags:["fake"],
+  fake:"黑色玻璃、黑曜石、染黑瑪瑙（磨圓珠串較常見混充）",
+  treat:"黑碧璽本身少見處理；碧璽族的加熱與裂隙充填主要用在彩色寶石級（GIA）",
+  eye:"原礦晶柱有明顯縱向條紋，橫切面近似圓弧三角形；玻璃質地均一、常見氣泡。磨圓珠子較難目視分辨",
+  lab:"雙折射、折射率高於一般玻璃，可由折射儀區分",
+  tip:"想確保真品，原礦晶柱比磨圓珠子容易辨認。"}},
+{id:"garnet",name:"石榴石",en:"Garnet",chakra:"root",elem:"火",
+ formula:"鐵鋁榴石 Fe₃Al₂(SiO₄)₃ 為主",hard:"6.5–7.5",sys:"等軸晶系",origin:"印度、斯里蘭卡、巴西",
+ folk:["民俗稱補氣血、恢復元氣","增強活力與再生力","女性人緣石之稱"],
+ pair:"與紅玉髓同屬火行、相得益彰；民俗建議氣場燥熱者少與金髮晶長期疊戴。",
+ auth:{flags:["fake"],
+  fake:"紅色玻璃、合成尖晶石；舊式「石榴石覆面二層石」（薄層石榴石黏在玻璃上）",
+  treat:"GIA 指石榴石通常沒有影響耐久性的處理問題，目前少見處理",
+  eye:"玻璃常有圓形氣泡與漩渦紋；二層石從側面可能看到接合線，頂面與下方光澤不同",
+  lab:"折射率、比重可確認石榴石種類（鐵鋁、鎂鋁、錳鋁等）",
+  tip:"平價紅色珠子多為天然低檔石榴石；高價大顆裸石才需要證書。"}},
+{id:"redjasper",name:"紅碧玉",en:"Red Jasper",chakra:"root",elem:"火",
+ formula:"隱晶質石英＋氧化鐵",hard:"6.5–7",sys:"三方晶系（隱晶質）",origin:"全球廣布",
+ folk:["穩定踏實的「大地養育者」","民俗稱增強耐力與持續行動力","緩解焦躁、回到當下"],
+ pair:"與赤鐵礦同戴民俗稱接地效果加倍，適合思緒常飄的人。",
+ auth:{flags:["treat"],
+  fake:"染色的其他石英質岩石、染色白紋石，或樹脂仿品",
+  treat:"鮮豔均勻者可能經染色（GIA 將染色列為玉髓類常見處理）",
+  eye:"天然紅碧玉偏磚紅、色塊自然斑駁；裂縫或小孔顏色特別深多為染料聚集",
+  lab:"放大檢查染料分布、紅外光譜；實驗室會用丙酮擦拭測染色（居家不建議）",
+  tip:"價格低、仿品動機小，主要留意顏色是否過度鮮艷。"}},
+{id:"hematite",name:"赤鐵礦",en:"Hematite",chakra:"root",elem:"金",elemNote:"金屬光澤屬金，黑色系亦有屬水一說",
+ formula:"Fe₂O₃",hard:"5–6.5",sys:"三方晶系",origin:"巴西、英國、中國",
+ folk:["強力接地、聚焦當下","民俗稱增強意志力與紀律","古羅馬士兵的護身石"],
+ pair:"金生水——與黑曜石、海藍寶相生；金屬感強，與淺色晶搭配對比出色。",
+ auth:{flags:["fake"],
+  fake:"「磁性赤鐵礦」（Hematine／Hemalyke），有分析顯示為人造鋇鍶鐵氧體，並非天然赤鐵礦",
+  treat:"目前少見",
+  eye:"天然赤鐵礦幾乎沒有磁性；會被磁鐵強力吸住或珠子彼此相吸，幾乎都是人造品。原礦在未上釉瓷片背面劃，條痕為紅褐色",
+  lab:"成分分析可確認是否為氧化鐵",
+  tip:"標榜「磁石手鍊」的通常不是天然赤鐵礦。"}},
+{id:"blackgoldsun",name:"黑金骨幹太陽石",en:"Black Golden Sunstone",chakra:"root",elem:"水",elemNote:"黑底屬水，金色閃光兼具火性",
+ formula:"深色長石基底含赤鐵礦／針鐵礦金色片狀包體（商業名稱）",hard:"6–6.5",sys:"三斜晶系（長石族）",origin:"印度、坦尚尼亞",
+ folk:["接地的同時點燃行動力，民俗稱「沉穩中的爆發力」","黑底金光被視為招正財的組合","適合需要穩定推進大目標的時期"],
+ pair:"兼具海底輪的沉穩與太陽石的活力，民俗視為單戴即自帶陰陽平衡的礦石；想強化財運可搭黃水晶。",
+ auth:{flags:["fake"],check:true,
+  fake:"人造金星玻璃（玻璃內加金屬片，黑底或藍黑底款）",
+  treat:"目前未見公開的處理資料",
+  eye:"金星玻璃閃點細小、密集、大小一致、分布極均勻，常有氣泡；天然長石的閃片大小不一、有層次感",
+  lab:"折射率與比重可區分玻璃和長石",
+  tip:"這是市場名稱，購買時請賣家說明基底礦物，有鑑定書更好。",
+  note:"「黑金骨幹太陽石」不是礦物學正式名稱，基底礦物與包體組成目前查不到機構文件，說法不一，待確認。"}},
+
+{id:"smokyquartz",name:"茶晶",en:"Smoky Quartz",chakra:"root",elem:"土",elemNote:"茶褐色屬土，深色近黑者亦有屬水一說",
+ formula:"SiO₂（天然輻射使鋁雜質形成色心而呈茶褐色）",hard:"7",sys:"三方晶系",origin:"巴西、馬達加斯加等地（產地廣泛）",
+ folk:["接地與穩定情緒的代表石","民俗稱化解壓力、吸收負面情緒","幫助把想法落實為行動"],
+ pair:"與黑碧璽、黑曜石同為海底輪防護組合；火生土——與紅玉髓、石榴石相生。",
+ auth:{flags:["treat"],
+  fake:"茶色玻璃、合成水晶；顏色極深近黑的「墨晶」也可能經人工輻照",
+  treat:"白水晶經實驗室輻照可變成茶色（GIA 列石英輻照處理）；顏色太深者也會加熱減淡",
+  eye:"天然茶晶顏色常有深淺分布、帶冰裂或包體；顏色均勻到近乎全黑又很透的晶柱要留意",
+  lab:"天然與人工輻照多半無法以肉眼區分，需實驗室判定",
+  tip:"茶晶是平價石，高價的「天然墨晶」才需要特別確認。",
+  note:"人工輻照茶晶在市場上有多普遍，各來源說法不一。"}},
+
+/* ---------- 臍輪 ---------- */
+{id:"carnelian",name:"紅玉髓",en:"Carnelian",chakra:"sacral",elem:"火",
+ formula:"隱晶質石英＋氧化鐵",hard:"6.5–7",sys:"三方晶系（隱晶質）",origin:"印度、巴西、烏拉圭",
+ folk:["熱情與行動力之石","民俗稱激發創造力、克服怯場","古埃及人視為勇氣護符"],
+ pair:"木生火——與綠幽靈搭配民俗稱事業運加乘；與石榴石同屬火行互補。",
+ auth:{flags:["treat"],
+  fake:"染色瑪瑙（灰白瑪瑙染成橙紅）、橙色玻璃",
+  treat:"加熱加深紅色、染色都很常見（GIA 列玉髓常見漂白與染色）",
+  eye:"透光看，天然者顏色呈雲霧狀漸層；染色者常見平行條帶特別深，或整體顏色過於均勻鮮艷",
+  lab:"加熱與天然色多半無法以肉眼區分，染色可由放大與光譜判斷",
+  tip:"市售紅玉髓多經加熱或染色，屬業界常態，但賣家應主動告知。"}},
+{id:"sunstone",name:"太陽石",en:"Sunstone",chakra:"sacral",elem:"火",
+ formula:"奧長石含赤鐵礦／銅片狀包體",hard:"6–6.5",sys:"三斜晶系",origin:"印度、挪威、美國奧勒岡",
+ folk:["注入正能量與樂觀","民俗稱驅散低落情緒、抗「冬季憂鬱」","領導魅力與舞台自信"],
+ pair:"與月光石為民俗經典「日月同輝」組合，象徵陰陽調和。",
+ auth:{flags:["fake","treat"],
+  fake:"人造金星玻璃（含銅片的玻璃）常被誤稱「太陽石」",
+  treat:"紅、綠色透明中長石（andesine）曾有銅擴散處理爭議（GIA 列長石擴散處理）；美國奧勒岡太陽石的顏色則非處理所致",
+  eye:"天然閃片為片狀包體，大小與方向不一；金星玻璃閃點細密均勻、常見氣泡",
+  lab:"擴散處理需實驗室化學分析才能確認",
+  tip:"紅色透明長石價差很大，購買時問清楚產地與是否處理。"}},
+{id:"orangecalcite",name:"橙色方解石",en:"Orange Calcite",chakra:"sacral",elem:"火",elemNote:"橙黃色系兼具土性",
+ formula:"CaCO₃",hard:"3",sys:"三方晶系",origin:"墨西哥",
+ folk:["活化創造力、掃除拖延","民俗稱帶來歡快輕盈的能量","溫和喚醒臍輪"],
+ pair:"硬度低易刮傷，建議單戴或搭皮繩；能量上火生土，與黃水晶相生。",
+ auth:{flags:[],check:true,
+  fake:"因價格低，仿品動機小；偶見與橙色玻璃或染色石混賣",
+  treat:"偶有上蠟增亮或染色的說法，未見機構文件",
+  eye:"硬度 3，指甲刮不動但小刀可刮出痕；遇稀酸會冒泡（會傷石，勿用於成品）",
+  lab:"折射率、雙折射明顯",
+  tip:"真偽風險低，重點在保養：怕刮、怕酸性清潔劑。",
+  note:"處理與仿品資料較少，相關說法待確認。"}},
+{id:"fireagate",name:"火瑪瑙",en:"Fire Agate",chakra:"sacral",elem:"火",
+ formula:"隱晶質石英含褐鐵礦薄層虹彩",hard:"6.5–7",sys:"三方晶系（隱晶質）",origin:"墨西哥、美國亞利桑那",
+ folk:["點燃內在熱情與性能量","民俗稱可將負能量反彈回源頭","虹彩火光象徵生命力"],
+ pair:"與黑碧璽搭配民俗稱「攻守兼備」——一個反彈、一個吸收。",
+ auth:{flags:[],check:true,
+  fake:"少見；偶見表面鍍膜或玻璃仿品",
+  treat:"目前少見",
+  eye:"天然虹彩在褐色底下呈葡萄狀層次、隨角度變換；鍍膜的彩光浮在表面、容易刮掉",
+  lab:"放大觀察虹彩層位置",
+  tip:"虹彩強、覆蓋面大的價格高，購買時多角度轉動觀察。",
+  note:"仿品資料較少，相關說法待確認。"}},
+{id:"imperialtopaz",name:"帝王拓帕石",en:"Imperial Topaz",chakra:"sacral",elem:"土",elemNote:"金橙色屬土，亦帶火性",
+ formula:"Al₂SiO₄(F,OH)₂",hard:"8",sys:"斜方晶系",origin:"巴西歐魯普雷圖（Ouro Preto）",
+ folk:["貴人運與自我價值感","民俗稱彰顯個人魅力、吸引資源","帝王之名象徵豐盛"],
+ pair:"火生土——與紅玉髓、太陽石相生；硬度 8 耐磨，適合日常主石。",
+ auth:{flags:["fake","treat"],
+  fake:"黃水晶、黃色合成剛玉、玻璃；顏色較淡的雪莉色托帕石被當帝王色賣",
+  treat:"托帕石常見加熱、輻照與表面塗層（GIA）",
+  eye:"同大小托帕石比黃水晶重、觸感滑；塗層品稜線處顏色容易磨掉",
+  lab:"折射率、比重可區分黃水晶；顏色成因與處理需實驗室判定",
+  tip:"帝王色的商業產地只有巴西歐魯普雷圖（GIA），價格便宜的「帝王托帕」需存疑。"}},
+
+/* ---------- 太陽神經叢輪 ---------- */
+{id:"citrine",name:"黃水晶",en:"Citrine",chakra:"solar",elem:"土",
+ formula:"SiO₂（鐵致色；市售多為熱處理紫晶）",hard:"7",sys:"三方晶系",origin:"巴西、尚比亞",
+ folk:["最知名的招財石，民俗稱正財偏財皆旺","增強自信與行動決斷","商家常置於收銀處聚財"],
+ pair:"與綠幽靈為民俗「正財＋事業」經典雙搭；與紫水晶共生即為紫黃晶。",
+ auth:{flags:["treat","fake"],
+  fake:"加熱紫水晶（市場主流）、合成石英、黃色玻璃",
+  treat:"GIA：天然黃色石英稀少，市售黃水晶多為紫水晶加熱而成",
+  eye:"加熱晶簇常見底部白、尖端深橘黃；天然黃晶多為淡黃、色調柔和均勻",
+  lab:"天然與加熱需實驗室判定；GIA 指鑑定費常高於石頭本身",
+  tip:"「天然黃水晶」多半難以查證，價格合理才是重點。"}},
+{id:"tigereye",name:"虎眼石",en:"Tiger's Eye",chakra:"solar",elem:"土",
+ formula:"矽化青石棉（石英交代纖維結構）",hard:"6.5–7",sys:"三方晶系（纖維狀）",origin:"南非、澳洲",
+ folk:["果斷與勇氣之石","民俗稱避小人、防護財運","貓眼光帶象徵洞察機會"],
+ pair:"與藍虎眼同族搭配，民俗稱「冷靜判斷＋果斷行動」兼備。",
+ auth:{flags:["treat"],
+  fake:"人造仿品少見",
+  treat:"紅虎眼多為加熱而成；深色料會以硝酸淡化；也有染色（GIA 將虎眼列入石英染色處理）",
+  eye:"藍、紫、綠等鮮艷色虎眼多為染色；紅虎眼不是另一種礦，而是加熱的虎眼",
+  lab:"放大檢查染料聚集",
+  tip:"買「紅虎眼」「紫虎眼」時，問清楚是否加熱或染色。"}},
+{id:"pyrite",name:"黃鐵礦",en:"Pyrite",chakra:"solar",elem:"金",
+ formula:"FeS₂",hard:"6–6.5",sys:"等軸晶系",origin:"西班牙、秘魯",
+ folk:["「愚人金」，民俗稱招財聚財力強","增強邏輯思考與執行力","金屬光澤被視為財富盾牌"],
+ pair:"土生金——與黃水晶、虎眼石相生，是民俗常見的「財運鐵三角」。",
+ auth:{flags:[],
+  fake:"與白鐵礦（marcasite）、黃銅礦混淆；也有鍍金屬色的仿品",
+  treat:"少見；有時上保護漆防氧化",
+  eye:"條痕為綠黑色；硬度可刮玻璃、手感沉；常見立方體晶形",
+  lab:"成分分析",
+  tip:"怕潮濕，久放易生鏽發黑，收納時保持乾燥。"}},
+{id:"amber",name:"琥珀",en:"Amber",chakra:"solar",elem:"土",
+ formula:"樹脂化石（有機寶石，近似 C₁₀H₁₆O）",hard:"2–2.5",sys:"非晶質",origin:"波羅的海、多明尼加",
+ folk:["安神定驚、溫和療癒","佛教七寶之一","數千萬年時光凝結，民俗稱能沉澱心緒"],
+ pair:"質地軟，避免與硬石同串磨損；能量上民俗建議與白水晶搭配定期淨化。",
+ auth:{flags:["fake","treat"],
+  fake:"柯巴樹脂（地質年代較年輕的樹脂）、塑膠、壓製琥珀（碎料加熱加壓再造，GIA 曾見混入方解石粉）",
+  treat:"熱油加熱（GIA）、壓製、染色；加熱常產生「太陽花」狀裂紋",
+  eye:"天然琥珀可浮在飽和鹽水上，玻璃與多數塑膠會下沉；紫外燈下天然琥珀多有螢光",
+  lab:"壓製琥珀標準檢測未必能分辨，GIA 建議以螢光顯微鏡觀察",
+  tip:"大塊又便宜的「蜜蠟」要小心；熱針測試會損傷，不要在成品上試。"}},
+{id:"goldrutile",name:"金髮晶",en:"Gold Rutilated Quartz",chakra:"solar",elem:"金",
+ formula:"石英含金紅石（TiO₂）針狀包體",hard:"7",sys:"三方晶系",origin:"巴西",
+ folk:["民俗稱招財力最剛猛的水晶之一","貴人運與領導氣場","衝勁十足，適合開拓期"],
+ pair:"能量剛猛，民俗建議體質敏感者搭配粉晶或月光石調和；與黃鐵礦同屬金行。",
+ auth:{flags:[],check:true,
+  fake:"玻璃內加纖維的仿品（少見）",
+  treat:"目前少見",
+  eye:"天然金紅石針多為直線、彼此交錯、有立體深度；仿品纖維排列過於整齊、可見氣泡",
+  lab:"放大與折射率可區分玻璃",
+  tip:"價值主要看髮絲密度、顏色與通透度。",
+  note:"仿品資料較少，相關說法待確認。"}},
+{id:"libyanglass",name:"利比亞隕石",en:"Libyan Desert Glass",chakra:"solar",elem:"土",elemNote:"隕石撞擊成因，亦帶火性",
+ formula:"天然二氧化矽玻璃（SiO₂ 約 98%，約 2,900 萬年前撞擊事件形成）",hard:"5.5–6",sys:"非晶質",origin:"埃及／利比亞邊境大沙海",
+ folk:["民俗稱強化太陽神經叢、顯化願望","圖坦卡門聖甲蟲胸飾的用石","「沙漠之金」象徵天賜豐盛"],
+ pair:"與捷克隕石並稱民俗「隕石雙星」；與黃水晶同屬土行相輔。",
+ auth:{flags:["fake"],
+  fake:"黃色人造玻璃、其他天然玻璃冒充",
+  treat:"目前少見",
+  eye:"天然者常見氣泡、流紋、白色雲狀或球狀包體，原石表面有風蝕磨砂感；人造玻璃過度清透、顏色過飽和",
+  lab:"GIA 曾以白色方石英球粒、近乎純二氧化矽成分與紅外光譜確認天然；其折射率約 1.44，低於多數人造玻璃",
+  tip:"名稱雖叫「隕石」，其實是撞擊形成的天然玻璃；高價成品建議附鑑定。"}},
+
+{id:"yellowfluorite",name:"黃螢石",en:"Yellow Fluorite",chakra:"solar",elem:"土",elemNote:"螢石族黃色款；紫色款見眉心輪「螢石」",
+ formula:"CaF₂（黃色螢石）",hard:"4",sys:"等軸晶系",origin:"中國、墨西哥、英國",
+ folk:["民俗稱提升思考條理與自信","與太陽神經叢的意志力相應","黃色系被視為帶來明朗心情"],
+ pair:"火生土——與紅玉髓、太陽石相生；與黃水晶同屬土行。硬度低，單戴或擺放為佳。",
+ auth:{flags:[],
+  fake:"黃色玻璃；黃色螢石也可能被誤當成黃水晶或其他黃色寶石",
+  treat:"加熱可減淡深色、輻照可加深淡色（國際寶石學會 IGS）；擺件偶有塗層、染色或樹脂浸漬",
+  eye:"硬度 4 易刮傷、有四個方向的完全解理；玻璃沒有解理、常見氣泡",
+  lab:"折射率低（約 1.43）、單折射，可區分黃水晶",
+  tip:"黃色螢石比綠、紫色少見，顏色特別鮮艷時可問是否處理。"}},
+
+/* ---------- 心輪 ---------- */
+{id:"rosequartz",name:"粉晶",en:"Rose Quartz",chakra:"heart",elem:"火",elemNote:"粉色系屬火，亦有屬水一說",
+ formula:"SiO₂ 含微量鈦／錳",hard:"7",sys:"三方晶系",origin:"巴西、馬達加斯加、莫三比克",
+ folk:["招人緣與桃花的代表石","柔化人際關係、化解對立","民俗稱幫助自我接納與愛"],
+ pair:"與菱錳礦並稱民俗「招桃花雙劍」；與黑碧璽一補一防是安全組合。",
+ auth:{flags:["fake","treat"],
+  fake:"染色石英、粉紅色玻璃",
+  treat:"染色、表面塗層（GIA 將兩者列為石英常見處理）",
+  eye:"天然粉晶多呈霧狀半透明、顏色柔和；染色者顏色集中在裂紋；玻璃有氣泡、過度透亮",
+  lab:"放大檢查染料與氣泡",
+  tip:"顏色太艷、太透又便宜的「粉晶」要存疑。"}},
+{id:"greenphantom",name:"綠幽靈",en:"Green Phantom Quartz",chakra:"heart",elem:"木",
+ formula:"石英含綠泥石幻影包體",hard:"7",sys:"三方晶系",origin:"巴西",
+ folk:["事業與正財的代表石","民俗稱帶來機會與貴人人脈","幻影山景象徵事業步步高"],
+ pair:"木生火——與紅玉髓、粉晶相生；與黃水晶為民俗財運雙搭。",
+ auth:{flags:[],check:true,
+  fake:"少見；注意與其他綠色包體水晶或染色石英混稱",
+  treat:"目前少見",
+  eye:"天然綠泥石幻影呈層層山形或雲霧狀、在晶體內部有立體感；顏色浮在表面或集中裂縫者存疑",
+  lab:"放大觀察包體",
+  tip:"價格主要看幻影的形狀、層次與通透度。",
+  note:"仿品資料較少，相關說法待確認。"}},
+{id:"aventurine",name:"東菱玉",en:"Green Aventurine",chakra:"heart",elem:"木",
+ formula:"石英岩含鉻雲母（砂金效應）",hard:"6.5–7",sys:"三方晶系（粒狀集合體）",origin:"印度",
+ folk:["「機會之石」，民俗稱提升幸運","安撫情緒、平衡心輪","價格親民的入門綠石"],
+ pair:"能量溫和百搭，與任何心輪石都相容，適合新手第一串。",
+ auth:{flags:["fake","treat"],
+  fake:"人造金星玻璃（綠色或銅色款）",
+  treat:"閃光弱的料常被染成鮮艷顏色",
+  eye:"天然東菱玉閃光細微柔和；金星玻璃閃點強烈、均勻、反光刺眼；顏色過艷多為染色",
+  lab:"暗場放大可見天然致色的雲母包體",
+  tip:"價格本就親民，主要避開顏色過度鮮艷的染色品。"}},
+{id:"rhodochrosite",name:"菱錳礦（紅紋石）",en:"Rhodochrosite",chakra:"heart",elem:"火",
+ formula:"MnCO₃",hard:"3.5–4",sys:"三方晶系",origin:"阿根廷、秘魯",
+ folk:["深層情感療癒之石","民俗稱招正緣、修復「內在小孩」","阿根廷國石"],
+ pair:"硬度低須避免碰撞與汗水；與粉晶同屬火行、民俗稱桃花加乘。",
+ auth:{flags:["fake"],
+  fake:"壓製三水鋁石＋方解石粉的仿品（GIA 2019）、染色方解石或大理石、粉紅玻璃；常與薔薇輝石（帶黑色脈紋）混淆",
+  treat:"浸漬樹脂（GIA 列入）",
+  eye:"天然紅白帶紋自然、有層次；薔薇輝石不透明、帶黑脈；壓製仿品手感偏輕",
+  lab:"GIA 指仿品比重約 2.0、折射率較低、長波紫外光螢光強，一般檢測即可區分",
+  tip:"冰種透明的高檔菱錳礦價高，建議附鑑定。"}},
+{id:"malachite",name:"孔雀石",en:"Malachite",chakra:"heart",elem:"木",
+ formula:"Cu₂CO₃(OH)₂",hard:"3.5–4",sys:"單斜晶系",origin:"剛果、俄羅斯",
+ folk:["民俗稱強力吸收負能量、情緒排毒","出行保護石","同心圓紋象徵孔雀開屏"],
+ pair:"民俗稱吸負性強、需勤淨化；含銅且硬度低，避免長時間接觸汗水與香水。",
+ auth:{flags:["fake"],check:true,
+  fake:"染色塑膠或樹脂（最常見）、壓製再造料",
+  treat:"低品質料以樹脂填補或壓製再造的說法普遍，未見機構文件",
+  eye:"天然孔雀石重、觸感涼、紋路細緻自然；仿品輕、溫、紋路重複單調，黑色帶過黑",
+  lab:"實驗室可用無損方式確認，但費用較高",
+  tip:"多數居家測試會傷石，高價件建議送檢。",
+  note:"處理方式的說法未經機構文件查證，待確認。"}},
+{id:"prehnite",name:"葡萄石",en:"Prehnite",chakra:"heart",elem:"木",
+ formula:"Ca₂Al₂Si₃O₁₀(OH)₂",hard:"6–6.5",sys:"斜方晶系",origin:"澳洲、中國、南非",
+ folk:["「希望之石」","民俗稱帶來豐盛與財富緣","柔和的直覺與內在平靜"],
+ pair:"與綠幽靈同屬木行、組成事業組合；與月光石搭配民俗稱可柔化過強能量。",
+ auth:{flags:[],check:true,
+  fake:"綠色玻璃、染色玉髓",
+  treat:"目前少見",
+  eye:"天然葡萄石淡黃綠、半透明，常見黑色針狀綠簾石包體；玻璃顏色均勻、有氣泡",
+  lab:"折射率可區分玻璃與玉髓",
+  tip:"帶黑針的葡萄石反而是天然的常見特徵。",
+  note:"仿品資料較少，相關說法待確認。"}},
+
+{id:"greenrutile",name:"綠髮晶",en:"Green Rutilated Quartz",chakra:"heart",elem:"木",
+ formula:"石英含綠色纖維狀包體（研究顯示多為鐵陽起石等角閃石，並非金紅石）",hard:"7",sys:"三方晶系",origin:"巴西、中國內蒙古",
+ folk:["民俗稱事業運與偏財的代表髮晶","招貴人、助開創新局","綠色象徵生機與成長"],
+ pair:"與綠幽靈同屬木行、民俗稱事業雙搭；木生火——與粉晶、紅玉髓相生。",
+ auth:{flags:[],check:true,
+  fake:"染色髮晶、玻璃內加纖維的仿品；也有其他綠色包體水晶混稱",
+  treat:"目前少見",
+  eye:"天然綠髮在晶體內立體交錯、粗細不一；顏色浮在裂縫或綠得過度鮮艷的存疑",
+  lab:"包體礦物需拉曼光譜確認（2024 年內蒙古樣品研究鑑定為鐵陽起石）",
+  tip:"名稱雖叫「髮晶」，綠色纖維通常不是金紅石。",
+  note:"綠髮晶的仿品與處理資料有限，待確認。"}},
+{id:"kunzite",name:"紫鋰輝石",en:"Kunzite",chakra:"heart",elem:"火",elemNote:"粉紫色屬火",
+ formula:"鋰輝石 LiAlSi₂O₆（錳致色）",hard:"6.5–7",sys:"單斜晶系",origin:"阿富汗、巴西、馬達加斯加",
+ folk:["民俗稱「愛之石」，柔化心輪","助人放下防備、接納情感","安定情緒、帶來溫柔能量"],
+ pair:"與粉晶、菱錳礦同屬火行，民俗稱桃花與自愛組合；長時間曝曬會褪色。",
+ auth:{flags:["treat"],
+  fake:"粉紫色玻璃、合成剛玉或尖晶石；外觀也易與摩根石、淡紫水晶混淆",
+  treat:"輻照後加熱可加深顏色，但處理色可能褪色（GIA）",
+  eye:"多色性明顯，不同角度看顏色深淺差很多；熱與強光會使顏色變淡（GIA）",
+  lab:"折射率、比重可區分玻璃與其他粉紫寶石",
+  tip:"收藏時避免陽光直射，晚上配戴更能保色。"}},
+{id:"greenfluorite",name:"綠螢石",en:"Green Fluorite",chakra:"heart",elem:"木",elemNote:"螢石族綠色款；紫色款見眉心輪「螢石」",
+ formula:"CaF₂（綠色螢石）",hard:"4",sys:"等軸晶系",origin:"中國、墨西哥、英國",
+ folk:["民俗稱清理心輪、舒緩情緒雜訊","專注與學習的輔助石","帶來清新、更新的感受"],
+ pair:"與螢石同族，可依顏色搭配不同輪位；木生火——與粉晶、紅玉髓相生。硬度低避碰撞。",
+ auth:{flags:[],
+  fake:"綠色玻璃；螢石本身也常被冒充成祖母綠等綠色寶石（IGS）",
+  treat:"加熱可減淡深色、輻照可使淡色或淺綠變藍、綠、紫（IGS）；擺件偶有塗層、染色或樹脂浸漬",
+  eye:"硬度 4 易刮傷、有四個方向的完全解理；玻璃沒有解理、常見氣泡",
+  lab:"折射率低（約 1.43）、單折射",
+  tip:"綠螢石平價常見，真正的風險是被當成高價綠寶石賣。"}},
+
+/* ---------- 喉輪 ---------- */
+{id:"aquamarine",name:"海藍寶",en:"Aquamarine",chakra:"throat",elem:"水",
+ formula:"綠柱石 Be₃Al₂Si₆O₁₈（鐵致色）",hard:"7.5–8",sys:"六方晶系",origin:"巴西、巴基斯坦",
+ folk:["溝通表達的代表石","民俗稱帶來平靜中的勇氣","自古為航海人的護身石"],
+ pair:"金生水——與白水晶、赤鐵礦相生；與月光石組成民俗「溫柔水系」。",
+ auth:{flags:["treat"],
+  fake:"藍色托帕石、合成尖晶石、藍色玻璃",
+  treat:"加熱去除綠調使顏色更藍（GIA）；也有裂隙充填（GIA）",
+  eye:"海藍寶轉動角度可見藍與近無色的多色性；藍托帕顏色常較濃艷；玻璃有氣泡",
+  lab:"折射率可區分托帕石與尖晶石",
+  tip:"多數海藍寶經加熱，屬業界常態，價格主要看顏色深淺與淨度。"}},
+{id:"bluelace",name:"藍紋瑪瑙",en:"Blue Lace Agate",chakra:"throat",elem:"水",
+ formula:"隱晶質石英（帶狀構造）",hard:"6.5–7",sys:"三方晶系（隱晶質）",origin:"納米比亞",
+ folk:["溫柔表達、說話不帶刺","民俗稱安撫喉輪緊張、緩和衝突","雲霧藍紋象徵平靜天空"],
+ pair:"能量溫和，適合與任何喉輪石疊戴；面試、談判前民俗常配戴。",
+ auth:{flags:["treat"],
+  fake:"染藍的普通瑪瑙",
+  treat:"染色（GIA 列玉髓常見染色）",
+  eye:"天然藍紋瑪瑙藍色淡雅、紋路細如蕾絲；顏色過深過亮、裂紋處特別藍多為染色",
+  lab:"放大與光譜可確認染料",
+  tip:"天然色偏淡是正常的，太鮮艷反而要留意。"}},
+{id:"amazonite",name:"天河石",en:"Amazonite",chakra:"throat",elem:"水",elemNote:"藍綠色兼具木性",
+ formula:"微斜長石 KAlSi₃O₈（鉛致色）",hard:"6–6.5",sys:"三斜晶系",origin:"秘魯、俄羅斯、莫三比克",
+ folk:["「勇敢說真話」之石","民俗稱化解口舌是非","又稱幸運翻盤石、希望之石"],
+ pair:"與藍晶石搭配民俗稱表達更精準；水生木的內部循環讓它自帶調和感。",
+ auth:{flags:["treat"],
+  fake:"染色石英岩、玻璃；本身也常被用來冒充綠松石（GIA）",
+  treat:"浸漬（GIA 列入）",
+  eye:"天然天河石常見白色格子紋或斜紋，解理面有閃光；仿品顏色均勻、沒有紋理",
+  lab:"折射率與紅外光譜可確認浸漬",
+  tip:"白色格紋是天然特徵，不是瑕疵。"}},
+{id:"kyanite",name:"藍晶石",en:"Kyanite",chakra:"throat",elem:"水",
+ formula:"Al₂SiO₅",hard:"4.5–7（雙向異性硬度）",sys:"三斜晶系",origin:"巴西、尼泊爾",
+ folk:["民俗稱少數「不吸附負能量、免消磁」的水晶","對齊全脈輪的橋樑石","讓溝通直達重點"],
+ pair:"民俗上百搭且可幫其他水晶「校準」；雙向硬度差異大，避免劇烈碰撞。",
+ auth:{flags:[],
+  fake:"少見；偶見藍色玻璃",
+  treat:"目前少見",
+  eye:"刀片狀晶體、縱向條紋明顯；沿長軸與橫向的硬度不同，是重要特徵",
+  lab:"折射率與多色性",
+  tip:"容易沿解理裂開，收納時避免碰撞。"}},
+{id:"turquoise",name:"綠松石",en:"Turquoise",chakra:"throat",elem:"水",elemNote:"藍綠色兼具木性",
+ formula:"CuAl₆(PO₄)₄(OH)₈·4H₂O",hard:"5–6",sys:"三斜晶系",origin:"伊朗、美國西南、中國湖北",
+ folk:["橫跨古埃及、波斯、藏地的護身聖石","旅行平安","民俗稱促進真誠溝通"],
+ pair:"多孔怕油汗與香水，建議最後配戴、先上妝；與青金石為古典藍色雙搭。",
+ auth:{flags:["fake","treat"],
+  fake:"染色白紋石（howlite）、塑膠、玻璃、合成綠松石、天河石等（GIA）；也有壓製再造料",
+  treat:"染色與浸漬穩定化非常普遍（GIA）",
+  eye:"染色白紋石的裂縫與孔洞積色、黑紋凹陷且特別黑；塑膠手感輕、溫；質地細者有蠟狀光澤",
+  lab:"是否浸漬需紅外光譜判定",
+  tip:"未處理原礦價差很大，請賣家書面揭露處理方式（GIA 建議所有處理都應揭露）。"}},
+{id:"hawkeye",name:"藍虎眼（鷹眼石）",en:"Hawk's Eye",chakra:"throat",elem:"水",
+ formula:"未完全氧化之矽化青石棉",hard:"6.5–7",sys:"三方晶系（纖維狀）",origin:"南非",
+ folk:["冷靜洞察、以「高空視野」看清局勢","民俗稱緩解壓力與焦躁","決策期的陪伴石"],
+ pair:"與虎眼石同族搭配——民俗稱冷靜判斷與果斷行動兼備，適合交易與談判工作者。",
+ auth:{flags:["treat"],
+  fake:"人造仿品少見",
+  treat:"染色（GIA 將虎眼類列入石英染色處理）",
+  eye:"天然藍虎眼為灰藍到藍黑；鮮艷寶藍或亮紫色多為染色",
+  lab:"放大檢查染料聚集",
+  tip:"與虎眼石同源，顏色差在氧化程度。"}},
+{id:"larimar",name:"海紋石（拉利瑪）",en:"Larimar",chakra:"throat",elem:"水",
+ formula:"針鈉鈣石 NaCa₂Si₃O₈(OH)（銅致色）",hard:"4.5–5",sys:"三斜晶系",origin:"多明尼加（全球唯一商業產地）",
+ folk:["「加勒比海之石」","民俗稱化解恐懼與情緒風暴","深層平靜、療癒喉輪創傷"],
+ pair:"硬度低、單戴為佳；與月光石民俗稱「海月組合」，安撫力極致。",
+ auth:{flags:["fake"],
+  fake:"陶瓷仿品（GIA 2013 曾記錄）、玻璃仿品",
+  treat:"目前少見",
+  eye:"天然海紋石藍白紋似水波、帶放射纖維狀；仿品紋路過度規則，放大可見氣泡",
+  lab:"GIA 記錄的陶瓷仿品折射率約 1.53、比重 1.87，都明顯低於真品",
+  tip:"全球唯一商業產地是多明尼加，標示其他產地者需存疑。"}},
+
+{id:"blueneedle",name:"藍針水晶",en:"Blue Needle Quartz",chakra:"throat",elem:"水",
+ formula:"石英含藍色針狀包體（GIA 文章指出多為藍線石，也有藍色電氣石的案例）",hard:"7",sys:"三方晶系",origin:"巴西巴伊亞等地",
+ folk:["民俗稱助清晰表達、說出內心想法","冷靜思緒、緩和緊張","藍色細針象徵直達重點的溝通"],
+ pair:"與海藍寶、藍紋瑪瑙同屬喉輪水系，可疊戴；金生水——與白水晶相生。",
+ auth:{flags:[],check:true,
+  fake:"染色爆花水晶、玻璃內加纖維的仿品",
+  treat:"目前少見",
+  eye:"天然藍針細如髮絲，在晶體內部成簇或沿幻影面分布；藍色暈開或集中在裂紋者多為染色",
+  lab:"GIA 以拉曼光譜確認這類包體為藍線石或藍色電氣石",
+  tip:"「藍針」是市場名稱，購買時可問清楚包體是哪種礦物。",
+  note:"市售「藍針水晶」對應的包體礦物不一，待確認。"}},
+{id:"bluespodumene",name:"藍鋰輝石",en:"Blue Spodumene",chakra:"throat",elem:"水",
+ formula:"鋰輝石 LiAlSi₂O₆（藍色款）",hard:"6.5–7",sys:"單斜晶系",origin:"產地資料有限（阿富汗等鋰輝石產區）",
+ folk:["民俗稱助溫和表達與傾聽","安撫焦慮、帶來平靜","被視為少見的喉輪石"],
+ pair:"與海藍寶同屬水行；與紫鋰輝石同族，民俗稱一個助表達、一個助愛心。解理明顯，避免碰撞。",
+ auth:{flags:["treat"],check:true,
+  fake:"藍色玻璃，或藍托帕石、海藍寶混稱",
+  treat:"GIA 指藍色鋰輝石的顏色可能來自天然或人工輻照，兩者難以分辨",
+  eye:"顏色可能在光照下數小時內褪成粉紅（GIA），購買後避免曝曬；有明顯解理與多色性",
+  lab:"顏色成因需實驗室判定",
+  tip:"刻面級藍鋰輝石很少見（GIA），平價藍色珠子要問清楚礦物名稱。",
+  note:"市場上「藍鋰輝石」所指的礦物與顏色成因說法不一，待確認。"}},
+
+/* ---------- 眉心輪 ---------- */
+{id:"lapis",name:"青金石",en:"Lapis Lazuli",chakra:"third",elem:"水",
+ formula:"岩石：青金石礦＋方解石＋黃鐵礦",hard:"5–5.5",sys:"等軸晶系（青金石礦）",origin:"阿富汗巴達赫尚",
+ folk:["智慧與真理之石","古埃及王室與圖坦卡門面具用石","民俗稱開啟直覺、深化洞察"],
+ pair:"與綠松石為古文明經典組合；結構含方解石，避免久泡水與酸性清潔劑。",
+ auth:{flags:["fake","treat"],
+  fake:"方鈉石、染色碧玉、玻璃、塑膠、陶瓷（GIA）",
+  treat:"染色以掩蓋白色方解石、上蠟或油增色增亮（GIA，穩定性普通）",
+  eye:"方鈉石沒有金色黃鐵礦點、多白紋；染色者連白色方解石處也泛藍；黃鐵礦過多會顯得暗綠",
+  lab:"GIA 可檢測染色與上蠟；實驗室會用丙酮擦拭測染料",
+  tip:"處理過的青金石怕熱和溶劑，只用溫肥皂水清潔（GIA）。"}},
+{id:"charoite",name:"紫龍晶",en:"Charoite",chakra:"third",elem:"火",
+ formula:"紫矽鹼鈣石（複雜矽酸鹽）",hard:"5–6",sys:"單斜晶系",origin:"俄羅斯恰拉河流域（全球唯一產地）",
+ folk:["民俗稱轉化恐懼為勇氣","靈性蛻變之石","紫色漩渦紋象徵龍騰"],
+ pair:"與舒俱來並稱民俗「紫色雙聖」；與紫水晶合稱三聖，冥想者常整組收藏。",
+ auth:{flags:["fake"],
+  fake:"塑膠仿品（GIA 記錄過，外觀與數值接近真品）、染色塊狀綠柱石夾石英",
+  treat:"目前無已知處理（IGS）",
+  eye:"漩渦狀纖維紋是重要特徵；純紫無紋的需進一步檢測",
+  lab:"折射率約 1.550–1.559、比重 2.54–2.78；熱針可測出塑膠（具破壞性）",
+  tip:"全球唯一產地是俄羅斯，紋路越立體越好辨認。"}},
+{id:"fluorite",name:"螢石（紫／彩虹）",en:"Fluorite",chakra:"third",elem:"水",elemNote:"五行依色而異：綠屬木、紫屬火；綠螢石見心輪、黃螢石見太陽神經叢輪",
+ formula:"CaF₂",hard:"4",sys:"等軸晶系",origin:"中國、墨西哥、英國",
+ folk:["「天才石」，民俗稱助專注與學習","清理思緒雜訊、建立秩序感","多色帶晶體如彩虹切片"],
+ pair:"硬度低避碰撞；民俗上放書桌工作檯的效果口碑勝於配戴。",
+ auth:{flags:[],
+  fake:"玻璃；螢石本身也常被冒充成紫水晶、祖母綠等寶石（IGS）",
+  treat:"加熱可減淡深色、輻照可加深淡色；擺件偶有塗層、染色或樹脂浸漬（國際寶石學會 IGS）",
+  eye:"硬度 4 易刮傷，有四個方向的完全解理；八面體造型是沿解理劈開的。玻璃沒有解理、常見氣泡",
+  lab:"折射率低（約 1.43）、單折射",
+  tip:"真偽風險不高，主要挑選色帶漂亮、少裂的。"}},
+{id:"iolite",name:"堇青石",en:"Iolite",chakra:"third",elem:"水",
+ formula:"Mg₂Al₄Si₅O₁₈",hard:"7–7.5",sys:"斜方晶系",origin:"印度、斯里蘭卡",
+ folk:["傳說中維京人的「羅盤石」","方向感與人生願景","民俗稱開啟第三眼視野"],
+ pair:"與藍虎眼搭配民俗稱「導航雙石」——一個看方向、一個看局勢。",
+ auth:{flags:[],
+  fake:"藍色玻璃；外觀與坦桑石相近",
+  treat:"很少處理，GIA 指它無法以加熱加深藍色",
+  eye:"多色性非常明顯：轉動時藍紫色會變成近無色或淡黃（GIA），玻璃沒有這個現象",
+  lab:"折射率與多色性",
+  tip:"常被當作平價坦桑石替代品，買時確認名稱標示正確。"}},
+{id:"sodalite",name:"方鈉石",en:"Sodalite",chakra:"third",elem:"水",
+ formula:"Na₈Al₆Si₆O₂₄Cl₂",hard:"5.5–6",sys:"等軸晶系",origin:"巴西、加拿大",
+ folk:["理性與直覺的平衡石","民俗稱深化思考、忠於真我","寫作者與研究者的陪伴石"],
+ pair:"常被誤認為青金石——以「無黃鐵礦金點」辨別；民俗稱兩者能量相近可互替。",
+ auth:{flags:[],check:true,
+  fake:"本身常被當青金石賣，少見被仿",
+  treat:"偶見染色的說法",
+  eye:"深藍帶白色脈紋、少有金點；藍色偏灰",
+  lab:"比重低於青金石",
+  tip:"以方鈉石價格買到就沒問題，留意被標成青金石高價賣。",
+  note:"處理說法未見機構文件，待確認。"}},
+{id:"sugilite",name:"舒俱來",en:"Sugilite",chakra:"third",elem:"火",
+ formula:"複雜鋰鉀鈉鐵錳矽酸鹽",hard:"5.5–6.5",sys:"六方晶系",origin:"南非（寶石級主產）、日本（首次發現地）",
+ folk:["民俗稱強力療癒與防護兼具","「化解業力」之說的代表石","慈愛與包容能量"],
+ pair:"與紫水晶、紫龍晶組成民俗「紫色三聖」；色深質潤者價高，注意染色仿品。",
+ auth:{flags:["fake"],
+  fake:"染色蛇紋石（GIA 2019）、染色大理石（GIA 2014）等",
+  treat:"浸漬說法不一",
+  eye:"染料常聚在裂縫與顆粒邊界；天然色為深紫到紫紅、分布不均，常帶黑色斑塊",
+  lab:"GIA 以折射率、比重、丙酮擦拭與光譜確認染色仿品",
+  tip:"高價舒俱來（尤其透光的「果凍」等級）建議附鑑定。"}},
+
+{id:"tanzanite",name:"丹泉石",en:"Tanzanite",chakra:"third",elem:"水",elemNote:"藍紫色，紫調亦有屬火一說",
+ formula:"黝簾石 Ca₂Al₃(SiO₄)(Si₂O₇)O(OH)（釩致色）",hard:"6–7",sys:"斜方晶系",origin:"坦尚尼亞（全球唯一商業產地）",
+ folk:["民俗稱開啟直覺與高層意識","轉化舊模式、迎接改變","深邃藍紫被視為智慧與靈性之色"],
+ pair:"與堇青石、青金石同為藍紫色眉心輪組；金生水——與白水晶、月光石相生。硬度不高，避免碰撞。",
+ auth:{flags:["treat","fake"],
+  fake:"合成鎂橄欖石、玻璃、合成尖晶石、YAG、方晶鋯石；丹泉石本身至今沒有合成品",
+  treat:"加熱是主要處理，市售多經加熱（GIA）；低檔石偶有鈷塗層（GIA 有塗層文件）",
+  eye:"轉動角度可見藍與紫的強烈多色性（GIA）；仿品多為單折射，二色鏡兩窗同色",
+  lab:"折射率 1.685–1.707，合成鎂橄欖石較低（約 1.63–1.67）；塗層需放大檢查",
+  tip:"加熱屬業界常態；粉、綠、黃色黝簾石不叫丹泉石（GIA）。"}},
+
+/* ---------- 頂輪 ---------- */
+{id:"clearquartz",name:"白水晶",en:"Clear Quartz",chakra:"crown",elem:"金",
+ formula:"SiO₂",hard:"7",sys:"三方晶系",origin:"巴西、中國、美國阿肯色",
+ folk:["「晶王」——淨化與放大萬用石","民俗稱可平衡七輪","常作為設定意念的載體"],
+ pair:"民俗稱能放大任何水晶的能量，是所有組合的安全牌；晶簇還可為其他水晶消磁。",
+ auth:{flags:["fake","treat"],
+  fake:"玻璃（俗稱熔煉水晶）、合成水晶",
+  treat:"表面鍍膜（如七彩「極光／Aura」水晶）、加熱後驟冷製造裂紋的「爆花水晶」（GIA 列石英常見塗層、充填等處理）",
+  eye:"天然水晶多有冰裂、雲霧或包體；玻璃常有圓形氣泡、握在手中較快變溫",
+  lab:"雙折射、折射率可區分玻璃",
+  tip:"完全無瑕的大水晶球又很便宜，可能是玻璃。"}},
+{id:"amethyst",name:"紫水晶",en:"Amethyst",chakra:"crown",elem:"火",
+ formula:"SiO₂（鐵致色＋天然輻照）",hard:"7",sys:"三方晶系",origin:"巴西、烏拉圭、尚比亞",
+ folk:["智慧與靈性的代表","民俗稱助安眠減壓","「紫氣東來」——社交與貴人運"],
+ pair:"與黃水晶天然共生即「紫黃晶」，民俗稱智慧與財富合一；長時間曝曬會褪色。",
+ auth:{flags:["fake"],
+  fake:"合成紫晶（水熱法）、紫色玻璃",
+  treat:"GIA 指紫水晶很少處理（加熱多用來轉成黃水晶）",
+  eye:"天然紫晶色帶多為平直或呈角度分布；合成品色帶不規則，放大可能見細碎包體",
+  lab:"巴西律雙晶與紅外光譜可協助分辨天然與合成（GIA）",
+  tip:"成品切面寶石較常遇到合成品；原礦晶簇較少見。"}},
+{id:"moonstone",name:"月光石",en:"Moonstone",chakra:"crown",elem:"金",elemNote:"白色屬金，月之意象亦有屬水一說",
+ formula:"正長石與鈉長石層狀交生（青白光暈）",hard:"6–6.5",sys:"單斜晶系",origin:"斯里蘭卡、印度",
+ folk:["溫柔直覺之石","民俗稱平衡女性能量與情緒潮汐","「旅人之石」，護佑夜行"],
+ pair:"與太陽石「日月同輝」；與海紋石「海月組合」——兩大民俗經典皆以它為軸。",
+ auth:{flags:["fake"],
+  fake:"乳白玻璃（市售「Opalite」）、拼合仿品（GIA 2013）；市售「彩虹月光石」其實是透明拉長石（GIA）",
+  treat:"目前少見",
+  eye:"天然光暈在表面下隨角度游移；乳白玻璃整體泛藍、背光偏橘黃，沒有層狀暈光",
+  lab:"折射率與比重",
+  tip:"「彩虹月光」也是天然長石，只是學名不同，價格應依此判斷。"}},
+{id:"labradorite",name:"拉長石（灰月光）",en:"Labradorite · Gray Moonstone",chakra:"crown",elem:"水",
+ formula:"斜長石系列（暈彩效應 Labradorescence）",hard:"6–6.5",sys:"三斜晶系",origin:"馬達加斯加、芬蘭",
+ folk:["民俗稱形成「靈光防護罩」","喚醒潛在天賦","人生變革期的護身石"],
+ pair:"市售「灰月光」多為拉長石——與月光石同屬長石族，民俗稱組成日常防護雙搭。",
+ auth:{flags:[],
+  fake:"人造仿品少見；常與月光石名稱混用",
+  treat:"拉長石本身少見處理；GIA 列出的長石擴散處理主要針對紅色透明品",
+  eye:"暈彩只在特定角度出現，換角度會變暗灰；若各角度都一樣閃亮，可能是鍍膜",
+  lab:"折射率約 1.56",
+  tip:"「灰月光」「彩虹月光」多屬拉長石，名稱不同但都是天然長石。"}},
+{id:"selenite",name:"透石膏",en:"Selenite",chakra:"crown",elem:"金",
+ formula:"CaSO₄·2H₂O（纖維狀石膏）",hard:"2",sys:"單斜晶系",origin:"摩洛哥、墨西哥",
+ folk:["民俗稱唯一「自淨化」且可淨化他石的礦石之一","連結高我、空間清理","月神 Selene 之名"],
+ pair:"遇水會溶解、切勿水洗；最常見用法是作為淨化盤，讓其他水晶「休息充電」。",
+ auth:{flags:["fake"],
+  fake:"市售「透石膏」棒、燈、淨化盤多為纖維石膏（satin spar），不是透明板狀的透石膏晶體；也有方解石混賣",
+  treat:"少見；有染色款",
+  eye:"透石膏為透明板狀晶體；纖維石膏有絲絹光澤、纖維平行排列。兩者硬度 2，指甲可刮",
+  lab:"兩者成分同為石膏，差別在晶體形態",
+  tip:"兩種都是石膏，價格便宜；名稱混用是業界常態，功用說法相同。"}},
+
+/* ---------- 全脈輪 ---------- */
+{id:"superseven",name:"超七",en:"Super Seven",chakra:"all",elem:"百搭",elemNote:"依主色偏火（紫紅）或水（煙黑）",
+ formula:"石英內含紫晶、白晶、煙晶、金紅石、針鐵礦、纖鐵礦、赤鐵礦七種共生",hard:"7",sys:"三方晶系",origin:"巴西聖靈州（Espírito Santo）",
+ folk:["民俗稱同時對應七個脈輪","「免消磁」之說的代表石","整體能量與運勢的全面提升"],
+ pair:"百搭王——民俗稱與任何水晶相容並放大整體；三輪骨幹（黑超七）近年在台灣特別熱門。",
+ auth:{flags:["fake"],check:true,
+  fake:"其他產地的紫晶或煙晶冠上超七之名；未含七種包體也被稱為超七",
+  treat:"目前少見",
+  eye:"觀察是否同時有紫晶、煙晶、金紅石針與紅黃色鐵質包體；單色紫晶不足以稱超七",
+  lab:"包體組成需放大或光譜確認",
+  tip:"「超七」是商業名稱（又稱 Melody stone），原始產地為巴西聖靈州；中國或印度貨源可能來自非洲。",
+  note:"七種包體中部分礦物（如纖鐵礦、針鐵礦）的辨識有爭議，產地說法也不一，待確認。"}},
+{id:"rainbowrutile",name:"彩兔毛",en:"Rainbow Rutilated Quartz",chakra:"all",elem:"百搭",elemNote:"多色包體、五行兼備",
+ formula:"石英含多色纖維狀角閃石／金紅石包體",hard:"7",sys:"三方晶系",origin:"巴西",
+ folk:["多色「兔毛」民俗稱對應多輪並行","柔化氣場、增添親和力","人緣與財氣兼收"],
+ pair:"溫和百搭；民俗上尤其適合用來調和金髮晶等剛猛能量，剛柔並濟。",
+ auth:{flags:[],check:true,
+  fake:"目前查不到具體仿品資料",
+  treat:"目前少見",
+  eye:"多色纖維各自有顏色、在晶體內部立體交錯；顏色暈開或集中在裂縫者存疑",
+  lab:"包體礦物需光譜確認",
+  tip:"「彩兔毛」是市場名稱，價值看纖維密度與色彩豐富度。",
+  note:"包體礦物種類（角閃石、金紅石或其他）說法不一，待確認。"}},
+{id:"auralite",name:"極光23",en:"Auralite-23",chakra:"all",elem:"百搭",
+ formula:"紫晶基底含多達 23 種礦物包體（商業名稱）",hard:"7",sys:"三方晶系",origin:"加拿大安大略雷灣（Thunder Bay）",
+ folk:["民俗稱「千年紫晶」、高頻療癒石","深度靜心與冥想輔助","全脈輪貫通、身心對齊"],
+ pair:"民俗稱單戴已足；與透石膏搭配被視為冥想極品組合。",
+ auth:{flags:["fake"],check:true,
+  fake:"巴西、非洲等其他產地的紫晶冠上極光23之名",
+  treat:"目前少見",
+  eye:"原產雷灣的料常見晶尖帶紅色赤鐵礦層、紫色帶煙晶調",
+  lab:"產地鑑定困難；GIA 2022 曾檢測一件賣家稱產自巴西、以「Auralite 23」名義販售的石英，含針鐵礦與赤鐵礦包體",
+  tip:"「極光23」是商業名稱；部分加拿大礦場改稱「雷灣紫晶」。購買時確認產地。",
+  note:"「含 23 種礦物」為商業說法，查不到機構文件證實，待確認。"}},
+{id:"rainbowtourmaline",name:"彩虹碧璽",en:"Rainbow Tourmaline",chakra:"all",elem:"百搭",elemNote:"七色俱全、五行兼備",
+ formula:"鋰電氣石（Elbaite）多色系列",hard:"7–7.5",sys:"三方晶系",origin:"巴西、阿富汗、奈及利亞",
+ folk:["「落入人間的彩虹」","七色民俗稱天然對應七輪","活力、好人緣與豐盛"],
+ pair:"民俗稱天然全脈輪對齊，適合作為主石、搭配任何單色晶點綴；注意市面染色仿品。",
+ auth:{flags:["fake","treat"],
+  fake:"染色爆花水晶、彩色玻璃",
+  treat:"加熱與裂隙充填（GIA）",
+  eye:"天然彩碧璽每顆顏色各異、色調自然，多有冰裂紋；染色品裂紋處顏色特別濃、色彩過艷",
+  lab:"折射率、雙折射可區分石英與玻璃；充填需放大檢查",
+  tip:"顏色太整齊統一的「彩虹碧璽」手鍊要留意。"}},
+{id:"redauralite",name:"紅極光23",en:"Red Auralite-23",chakra:"all",elem:"百搭",elemNote:"紅色調偏火",
+ formula:"紫晶基底，晶尖帶紅色鐵質（多稱赤鐵礦）的極光23紅頂款（商業名稱）",hard:"7",sys:"三方晶系",origin:"加拿大安大略雷灣（Thunder Bay）",
+ folk:["民俗稱兼具極光23的高頻與海底輪的穩定","紅頂象徵行動力與生命力","深度冥想時保持接地"],
+ pair:"與極光23同源，可互相搭配；與透石膏同擺民俗稱冥想組合。",
+ auth:{flags:["fake"],check:true,
+  fake:"其他產地帶紅色鐵質的紫晶冠上此名",
+  treat:"目前未見處理資料",
+  eye:"天然紅頂為赤鐵礦包體或表層，顏色在晶體內有層次；顏色均勻浮在表面或一擦就掉者存疑",
+  lab:"GIA 曾以拉曼光譜確認以「Auralite 23」名義販售的石英含赤鐵礦（紅色片狀）與針鐵礦包體",
+  tip:"「紅極光23」是商業名稱，購買時確認產地是否為加拿大雷灣。",
+  note:"紅色多數賣家稱為赤鐵礦，但未見機構針對「紅極光23」的專文，待確認。"}},
+{id:"blackgoldseven",name:"黑金超七",en:"Black Gold Super Seven",chakra:"all",elem:"百搭",elemNote:"黑底偏水、金色偏金",
+ formula:"商業名稱。賣家多描述為深色石英內含大量黑色與金色鐵質包體的超七，實際包體組成未見機構資料",hard:"7",sys:"三方晶系",origin:"巴西（賣家說法）",
+ folk:["民俗稱兼具超七的全面能量與更強的防護","黑金配色被視為事業與財運組合","穩定中帶有衝勁"],
+ pair:"與超七同族，民俗稱可互相疊戴；想強化財運可搭黃水晶或金髮晶。",
+ auth:{flags:["fake"],check:true,
+  fake:"一般煙晶或含黑色包體的水晶冠上此名；不含紫晶等多種包體也被這樣叫",
+  treat:"目前未見處理資料",
+  eye:"觀察是否有紫晶色帶與多種包體；只有黑色包體者較接近一般含包體石英",
+  lab:"包體組成需放大或光譜確認",
+  tip:"名稱主要在華語市場流通、價差大，購買時請賣家說明包體與產地。",
+  note:"「黑金超七」沒有礦物學定義，查不到機構文件，成分與產地都待確認。"}},
+{id:"rainbowspodumene",name:"彩鋰輝石",en:"Multicolor Spodumene",chakra:"all",elem:"百搭",elemNote:"粉紫、綠、黃多色並存",
+ formula:"鋰輝石 LiAlSi₂O₆ 多色系列（紫鋰輝石、翠綠鋰輝石、黃色鋰輝石等）",hard:"6.5–7",sys:"單斜晶系",origin:"阿富汗、巴西、巴基斯坦",
+ folk:["民俗稱多色對應多個脈輪、溫和平衡","帶來輕盈與好心情","愛與成長能量兼具"],
+ pair:"溫和百搭；民俗上可與紫鋰輝石、彩虹碧璽一起疊戴。各色都怕曬，注意保色。",
+ auth:{flags:["treat"],check:true,
+  fake:"彩色玻璃、染色爆花水晶；也有彩色碧璽混稱",
+  treat:"鋰輝石常見輻照與加熱改色（GIA）",
+  eye:"每顆顏色不同、色調柔和，有解理與多色性；顏色過艷又整齊者存疑",
+  lab:"折射率、比重可區分碧璽與玻璃",
+  tip:"「彩鋰輝石」是多色鋰輝石的市場統稱，曝曬易褪色。",
+  note:"名稱為市場統稱，個別手串可能混入其他礦物，待確認。"}}
+];
+
+/* ===================== 五行運算 ===================== */
+const SHENG = {"木":"火","火":"土","土":"金","金":"水","水":"木"};   // 我生
+const SHENG_REV = {"火":"木","土":"火","金":"土","水":"金","木":"水"}; // 生我
+const KE = {"木":"土","土":"水","水":"火","火":"金","金":"木"};       // 我剋
+const KE_REV = {"土":"木","水":"土","火":"水","金":"火","木":"金"};   // 剋我
+
+function byElem(e){ return DATA.filter(d=>d.elem===e).map(d=>d); }
+function nameChips(list, exceptId){
+  return list.filter(d=>d.id!==exceptId).slice(0,8)
+    .map(d=>`<button class="pchip" data-open="${d.id}">${d.name}</button>`).join("");
+}
+const FLAG_LABEL = {fake:"仿品多", treat:"常見處理"};
+function flagBadges(a){
+  let h = (a.flags||[]).map(f=>`<span class="badge b-warn">⚠ ${FLAG_LABEL[f]}</span>`).join("");
+  if(a.check) h += `<span class="badge b-check">待確認</span>`;
+  return h;
+}
+
+/* ===================== 渲染 ===================== */
+const CH_ORDER = ["root","sacral","solar","heart","throat","third","crown","all"];
+const main = document.getElementById("main");
+const navInner = document.getElementById("navInner");
+
+CH_ORDER.forEach(key=>{
+  const c = CHAKRAS[key];
+  // 導覽
+  const a = document.createElement("button");
+  a.type = "button";
+  a.className = "navbtn";
+  a.innerHTML = `<span class="dot ${c.rainbow?'dot-all':''}" style="${c.rainbow?'':'background:'+c.hex}"></span>${c.name}`;
+  a.addEventListener("click", ()=>{
+    const target = document.getElementById("sec-"+key);
+    if(target) target.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  navInner.appendChild(a);
+  // 區塊
+  const sec = document.createElement("section");
+  sec.className = "section"; sec.id = "sec-"+key;
+  const crystals = DATA.filter(d=>d.chakra===key);
+  sec.innerHTML = `
+    <div class="sec-head">
+      <div class="sec-orb" style="background:${c.rainbow?'conic-gradient(#C4696E,#DB8A4F,#D9AE4E,#7BAE8B,#6D9FC0,#7B7DB8,#A98BC0,#C4696E)':c.hex}"></div>
+      <h2 class="sec-title">${c.name}<small>${c.en} · ${crystals.length} 種礦石</small></h2>
+    </div>
+    <p class="sec-desc">${c.desc}</p>
+    <div class="grid">
+      ${crystals.map(d=>`
+        <button class="card" data-open="${d.id}" data-elem="${d.elem}" data-flags="${(d.auth.flags||[]).join(' ')}" style="--accent:${c.rainbow?'#B08BB5':c.hex}">
+          <h3>${d.name}</h3>
+          <span class="en">${d.en}</span>
+          <div class="badges">
+            <span class="badge b-elem b-${d.elem}">五行 · ${d.elem}</span>
+            <span class="badge b-hard">硬度 ${d.hard}</span>
+            ${flagBadges(d.auth)}
+          </div>
+          <p class="hook">${d.folk[0]}</p>
+          <span class="more">查看介紹、鑑定與搭配 →</span>
+        </button>`).join("")}
+    </div>`;
+  main.appendChild(sec);
+});
+
+/* ===================== 篩選（五行 × 鑑定） ===================== */
+const state = {elem:"全部", auth:"全部"};
+function applyFilter(){
+  document.querySelectorAll(".card").forEach(card=>{
+    const okE = state.elem==="全部" || card.dataset.elem===state.elem;
+    const okA = state.auth==="全部" || card.dataset.flags.split(" ").includes(state.auth);
+    card.classList.toggle("hide", !(okE && okA));
+  });
+  document.querySelectorAll(".section").forEach(sec=>{
+    const visible = sec.querySelectorAll(".card:not(.hide)").length;
+    sec.classList.toggle("hide", visible===0);
+  });
+}
+const elemRow = document.getElementById("elemRow");
+["全部","金","木","水","火","土","百搭"].forEach((e,i)=>{
+  const b = document.createElement("button");
+  b.className = "chip"+(i===0?" on":"");
+  b.dataset.e = e; b.textContent = e==="全部"?"全部":(e==="百搭"?"🌈 百搭":e+"行");
+  b.addEventListener("click",()=>{
+    elemRow.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on");
+    state.elem = e; applyFilter();
+  });
+  elemRow.appendChild(b);
+});
+const authRow = document.getElementById("authRow");
+[["全部","鑑定：全部"],["fake","⚠ 易買到仿品"],["treat","⚠ 常見處理"]].forEach(([k,label],i)=>{
+  const b = document.createElement("button");
+  b.className = "chip auth"+(i===0?" on":"");
+  b.dataset.a = k; b.textContent = label;
+  b.addEventListener("click",()=>{
+    authRow.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on");
+    state.auth = k; applyFilter();
+  });
+  authRow.appendChild(b);
+});
+
+/* ===================== Modal ===================== */
+const overlay = document.getElementById("overlay");
+const modal = document.getElementById("modal");
+
+function authHTML(a){
+  return `
+    <div class="m-sec gem">
+      <h4>鑑定與購買<span class="gem-tag">寶石學內容</span></h4>
+      ${(a.flags&&a.flags.length)||a.check?`<div class="gem-flags">${flagBadges(a)}</div>`:""}
+      <table class="phys gem-table">
+        <tr><td>仿品／易混淆</td><td>${a.fake}</td></tr>
+        <tr><td>常見優化處理</td><td>${a.treat}</td></tr>
+        <tr><td>肉眼／居家可看</td><td>${a.eye}</td></tr>
+        <tr><td>需送鑑定</td><td>${a.lab}</td></tr>
+      </table>
+      <div class="gem-tip">💡 ${a.tip}</div>
+      ${a.note?`<div class="gem-note">⚠ ${a.note}</div>`:""}
+    </div>`;
+}
+
+function openModal(id){
+  const d = DATA.find(x=>x.id===id); if(!d) return;
+  const c = CHAKRAS[d.chakra];
+  let pairHTML = "";
+  if(d.elem === "百搭"){
+    pairHTML = `
+      <div class="pair-group pg-same">
+        <div class="pg-t">🌈 百搭型 · 與所有水晶相容</div>
+        民俗上全脈輪礦石不受五行相剋限制，可作為主石搭配任何單一脈輪水晶，也常被用來調和整串能量。
+      </div>`;
+  } else {
+    const good = [...byElem(SHENG_REV[d.elem]), ...byElem(SHENG[d.elem])];
+    const same = byElem(d.elem);
+    const bad  = [...byElem(KE[d.elem]), ...byElem(KE_REV[d.elem])];
+    const allc = byElem("百搭");
+    pairHTML = `
+      <div class="pair-group pg-good">
+        <div class="pg-t">✦ 五行相生（${SHENG_REV[d.elem]}生${d.elem} · ${d.elem}生${SHENG[d.elem]}）</div>
+        <div class="pair-chips">${nameChips(good,d.id)||"—"}</div>
+      </div>
+      <div class="pair-group pg-same">
+        <div class="pg-t">✦ 同行相求（同屬${d.elem}行）</div>
+        <div class="pair-chips">${nameChips(same,d.id)||"—"}</div>
+      </div>
+      <div class="pair-group pg-same">
+        <div class="pg-t">✦ 全脈輪百搭</div>
+        <div class="pair-chips">${nameChips(allc,d.id)}</div>
+      </div>
+      <div class="pair-group pg-bad">
+        <div class="pg-t">✦ 相剋留意（${d.elem}剋${KE[d.elem]} · ${KE_REV[d.elem]}剋${d.elem}）</div>
+        <div class="pair-chips">${nameChips(bad,d.id)||"—"}</div>
+        <span style="font-size:.74rem;color:var(--ink-soft)">民俗說法為長期同戴宜留意，並非絕對禁忌；美感與個人喜好仍為優先。</span>
+      </div>`;
+  }
+  modal.innerHTML = `
+    <button class="close" aria-label="關閉">✕</button>
+    <div class="m-head">
+      <h2>${d.name}</h2>
+      <span class="en">${d.en}</span>
+      <div class="m-badges">
+        <span class="badge b-chakra" style="background:${c.rainbow?'linear-gradient(120deg,#C4696E,#D9AE4E,#7BAE8B,#6D9FC0,#A98BC0)':c.hex}">${c.name}</span>
+        <span class="badge b-elem b-${d.elem}">五行 · ${d.elem}</span>
+        ${d.elemNote?`<span class="badge b-hard">${d.elemNote}</span>`:""}
+      </div>
+    </div>
+    <div class="m-sec">
+      <h4>物理性質</h4>
+      <table class="phys">
+        <tr><td>成分／本質</td><td>${d.formula}</td></tr>
+        <tr><td>莫氏硬度</td><td>${d.hard}</td></tr>
+        <tr><td>晶系</td><td>${d.sys}</td></tr>
+        <tr><td>主要產地</td><td>${d.origin}</td></tr>
+      </table>
+    </div>
+    ${authHTML(d.auth)}
+    <div class="m-sec">
+      <h4>流傳功效<span class="folk-tag">民俗說法 · 無科學實證</span></h4>
+      <ul class="folk-list">${d.folk.map(f=>`<li>${f}</li>`).join("")}</ul>
+    </div>
+    <div class="m-sec">
+      <h4>搭配指南</h4>
+      <div class="pair-note">${d.pair}</div>
+      ${pairHTML}
+    </div>
+    <div class="m-foot">功效與五行內容為坊間流傳說法，僅供文化參考，不構成醫療或健康建議。物理性質依礦物學公開資料整理；鑑定內容依 GIA 等寶石學公開資料整理，居家觀察僅供初步篩選，貴重品請送合格鑑定機構。</div>`;
+  overlay.classList.add("show");
+  document.body.style.overflow = "hidden";
+  modal.scrollTop = 0;
+  modal.querySelector(".close").addEventListener("click", closeModal);
+}
+function closeModal(){
+  overlay.classList.remove("show");
+  document.body.style.overflow = "";
+}
+overlay.addEventListener("click", e=>{ if(e.target===overlay) closeModal(); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeModal(); });
+document.addEventListener("click", e=>{
+  const t = e.target.closest("[data-open]");
+  if(t) openModal(t.dataset.open);
+});
+</script>
+</body>
+</html>
